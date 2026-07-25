@@ -1,0 +1,18 @@
+[
+  {
+    "role": "user",
+    "content": "Hi"
+  },
+  {
+    "role": "greeting",
+    "content": "Hey! 👋<br><br><b>What's on your mind today?</b>"
+  },
+  {
+    "role": "user",
+    "content": "What is software testing"
+  },
+  {
+    "role": "model",
+    "content": "<h3>🔹 Core Answer</h3><ul><li>Software testing is evaluation</li><li>Verifies software functionality</li><li>Finds bugs and defects</li></ul><h3>📘 Deep Explanation</h3><ul><li>Involves testing processes</li><li>Evaluates software quality</li><li>Ensures user satisfaction</li></ul><h3>⚡ Real-Time Example</h3><ul><li>Login form testing</li><li>Verifies input validation</li><li>Checks error messages</li></ul><h3>🧩 Breakdown</h3><ul><li>Functional testing</li><li>Non-functional testing</li><li>Types of testing</li></ul><h3>🎯 Key Takeaway</h3><ul><li>Software testing is crucial (Medium confidence)</li></ul><h3>🚀 Suggested Content</h3><ul><li>Not available.</li></ul><h3>📊 Confidence</h3><ul><li>Medium</li></ul><h3>🧠 Query Type</h3><ul><li>learning</li></ul><h3>🌐 Sources Used</h3><ul><li>What is Software Testing: Definition, Types and Best Practices | BrowserStack | https://www.browserstack.com/guide/what-is-software-testing</li><li>Software Testing | https://condor.depaul.edu/sjost/hci430/documents/testing/software-testing.htm</li><li>Types of Software Testing Strategies with Examples - TestRail | https://www.testrail.com/blog/software-testing-strategies/</li><li>Introduction to Software Testing - GeeksforGeeks | https://www.geeksforgeeks.org/software-testing/software-testing-basics/</li><li>Types of Software Testing: Definitions, Examples &amp; When to Use Each | https://www.testingxperts.com/blog/types-of-software-testing</li></ul>"
+  }
+]
