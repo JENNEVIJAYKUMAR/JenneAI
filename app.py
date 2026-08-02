@@ -143,9 +143,9 @@ if "active_chat" not in st.session_state:
 # SIDEBAR
 # =========================
 with st.sidebar:
-    st.markdown("## 🧠 JenneAI")
+    st.markdown("## ◎∞✦ JenneAI")
 
-    if st.button("➕ New Chat", use_container_width=True):
+    if st.button("📝 New Chat", use_container_width=True):
         cid = create_chat_id()
         st.session_state.chats[cid] = {
             "title": "New Chat",
