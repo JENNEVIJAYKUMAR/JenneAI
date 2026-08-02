@@ -462,7 +462,7 @@ for index, msg in enumerate(messages):
 
         sources = msg.get("sources", [])
         if sources:
-            with st.expander("Sources"):
+            with st.expander("🌐 Sources"):
                 for i, src in enumerate(sources, start=1):
                     st.markdown(
                         f"""
