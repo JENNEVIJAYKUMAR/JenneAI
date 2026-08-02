@@ -1,85 +1,87 @@
 # 🧠 JenneAI 🔥
-Enterprise AI Knowledge Assistant powered by RAG, LangChain & Groq ⚡
+
+LLM-powered AI Assistant delivering intelligent conversations, real-time response generation, and a seamless ChatGPT-inspired user experience.
 
 ---
 
 ## 🌐 Live App
+
 👉 https://jenneAI.streamlit.app/
 
 ---
 
-## 🚀 Overview
+# 🚀 Overview
 
-JenneAI is an intelligent **Enterprise AI Knowledge Assistant** that enables users to interact with organizational documents using natural language.
+JenneAI is a modern AI assistant designed to provide fast, intelligent, and natural conversations through Large Language Models (LLMs).
 
-Unlike traditional chatbots, JenneAI combines **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Vector Search, and Conversation Memory** to deliver **accurate, context-aware, and source-grounded responses** from enterprise knowledge bases.
+Inspired by ChatGPT, it offers a clean conversational interface with features like streaming responses, chat management, markdown support, and a premium user experience.
 
-Built using **Python, Streamlit, LangChain, Groq, FAISS, and Hugging Face Embeddings**, JenneAI provides a modern **ChatGPT-style experience** for enterprise document intelligence.
-
----
-
-## ✨ Features
-
-📄 Intelligent document question answering  
-🧠 Retrieval-Augmented Generation (RAG)  
-🔍 Semantic search using vector embeddings  
-📚 Multi-document support (PDF, DOCX, TXT)  
-⚡ Ultra-fast responses with Groq LLM  
-💾 Conversation memory for contextual chats  
-🎯 Accurate source-based answers  
-📑 Automatic document chunking & indexing  
-🔎 Context-aware information retrieval  
-💬 ChatGPT-style conversational interface  
-📌 Multi-chat sessions  
-➕ New Chat functionality  
-✏️ Rename chats  
-🗑️ Delete chats  
-📥 Export chat history  
-📋 Copy responses (ChatGPT-style)  
-🎨 Modern premium dark UI  
-🚀 Deployed on Streamlit Cloud
+Built using Python and Streamlit, JenneAI focuses on delivering responsive AI interactions with a simple and intuitive interface.
 
 ---
 
-## 🧠 How It Works
+# ✨ Features
+
+💬 Intelligent AI conversations
+
+⚡ Real-time response streaming
+
+📝 Markdown response rendering
+
+📌 Multi-chat conversations
+
+➕ Create New Chat
+
+✏️ Rename chats
+
+🗑️ Delete chats
+
+📋 Copy AI responses
+
+📥 Export chat history
+
+💾 Persistent conversation history
+
+🎨 Modern responsive UI
+
+🌙 Premium dark mode
+
+🚀 Streamlit Cloud deployment
+
+---
+
+# 🧠 How It Works
 
 ```
-User Uploads Documents
-          ↓
-Document Processing
-          ↓
-Text Chunking
-          ↓
-Vector Embedding Generation
-          ↓
-FAISS Vector Database
-          ↓
-Semantic Retrieval (RAG)
-          ↓
-Groq LLM Reasoning
-          ↓
-Context-Aware Response
+User Question
+      ↓
+Prompt Processing
+      ↓
+LLM API
+      ↓
+AI Response Generation
+      ↓
+Streaming Response
+      ↓
+Conversation History
 ```
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
 | Layer | Technology |
 |--------|------------|
 | Frontend | Streamlit |
 | Backend | Python |
-| LLM | Groq (LLaMA 3.3 70B) |
-| AI Framework | LangChain |
-| RAG Workflow | LangChain RAG |
-| Embeddings | Hugging Face Transformers |
-| Vector Database | FAISS |
-| Document Processing | PyPDF2, Docx2txt |
+| AI Model | Groq / OpenAI LLM |
+| API Integration | LLM API |
+| UI | Streamlit Components |
 | Deployment | Streamlit Cloud |
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
 ```
 JenneAI/
@@ -88,62 +90,48 @@ JenneAI/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-├── documents/
-├── vectorstore/
+├── assets/
 ├── utils/
-│   ├── embeddings.py
-│   ├── retriever.py
-│   ├── rag_pipeline.py
-│   └── document_loader.py
+├── chat_history/
 └── .streamlit/
     └── secrets.toml
 ```
 
 ---
 
-## ⚙️ Setup & Run Locally
+# ⚙️ Setup
 
-### 1. Clone the repository
+### Clone Repository
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/JenneAI.git
+
 cd JenneAI
 ```
 
----
-
-### 2. Install dependencies
+### Install
 
 ```bash
 pip install -r requirements.txt
 ```
 
----
+### Configure API Key
 
-### 3. Add API Keys
-
-Create folder:
+Create
 
 ```
-.streamlit/
+.streamlit/secrets.toml
 ```
 
-Create file:
-
-```
-secrets.toml
-```
-
-Add:
+Add
 
 ```toml
-GROQ_API_KEY="your_groq_api_key"
-HUGGINGFACE_API_KEY="your_huggingface_api_key"
+GROQ_API_KEY="YOUR_API_KEY"
 ```
 
----
+(or OpenAI API Key if using OpenAI)
 
-### 4. Run the application
+### Run
 
 ```bash
 streamlit run app.py
@@ -151,52 +139,32 @@ streamlit run app.py
 
 ---
 
-## 🧠 RAG Pipeline
+# 🌐 Deployment
 
-```
-Enterprise Documents
-          ↓
-Text Extraction
-          ↓
-Chunking
-          ↓
-Embeddings
-          ↓
-FAISS Vector Store
-          ↓
-Similarity Search
-          ↓
-Relevant Context
-          ↓
-Groq LLM
-          ↓
-Final Answer with Sources
-```
+Deploy easily using **Streamlit Cloud**.
 
 ---
 
-## 🌐 Deployment
+# 🚀 Future Enhancements
 
-JenneAI is deployed using **Streamlit Cloud**.
+🌐 Web Search Integration
+
+📄 File Upload & Analysis
+
+🖼️ Image Understanding
+
+🎙️ Voice Conversations
+
+🧠 Long-Term Memory
+
+🤖 AI Agent Workflows
+
+🔌 Tool Calling
+
+📱 Mobile-Friendly UI
 
 ---
 
-## 📌 Future Enhancements
-
-🤖 Multi-Agent AI Workflow  
-🔄 Hybrid Search (Keyword + Semantic)  
-🌍 Multi-language Document Support  
-🎙️ Voice-based Document Chat  
-📊 Knowledge Analytics Dashboard  
-📁 Cloud Storage Integration (Google Drive, SharePoint)  
-👥 Role-Based Access Control (RBAC)  
-⚡ MCP Tool Integration  
-🧠 Long-Term Memory Support
-
----
-
-## 👨‍💻 Author
+# 👨‍💻 Author
 
 **Vijay Kumar Jenne**
-
----
