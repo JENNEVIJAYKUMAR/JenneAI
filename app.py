@@ -23,7 +23,7 @@ st.set_page_config(
 GROQ_API_KEY = st.secrets.get("GROQ_API_KEY", "")
 TAVILY_API_KEY = st.secrets.get("TAVILY_API_KEY", "")
 
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = "openai/gpt-oss-120b"
 CHAT_FILE = "jenne_mind_chats.json"
 
 MAX_SEARCH_RESULTS = 8
